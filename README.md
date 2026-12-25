@@ -1,8 +1,12 @@
-# Agentic Forex Trading: lecture resources
+# Agentic Forex Trading: Course Resource Guide
 
-Supplementary resource files for the beginner forex course **Forex Automation for Beginners: Grok AI Bot Command Center** (Udemy title: **Turbocharged Forex Trading with Grok Bot AI for Beginners**) and for its companion KDP book.
+Companion resource files for the book **Agentic Forex Trading with Grok Bot AI for Beginners** and the Udemy course **Turbocharged Forex Trading with Grok Bot AI for Beginners**.
 
-Use these files to follow along and recreate every lecture demo: the course map, worksheets, checklists, glossary pages, the paper trade journal and results calculator, the four bot skill texts, the desk-packet JSON files, and the finished Command Center app. Everything in this course is **paper trading only**.
+Video course on Udemy: [Turbocharged Forex Trading with Grok Bot AI for Beginners](https://www.udemy.com/course/turbocharged-forex-trading-with-grok-bot-ai-for-beginners/?referralCode=D592DCDB16906241333F)
+
+This is the resource guide named in the book and the course. Download these files to follow along and recreate every lecture demo: the course map, worksheets, checklists, glossary pages, the paper trade journal and results calculator, the four bot skill texts, the desk-packet JSON files, the dashboard prompt, and the finished Command Center app.
+
+**How to use the bot files:** save each bot skill text (`*-skill.md`) as that bot's instructions in Grok Bot or your AI chat, fill in the templates and worksheets as you go, record your twenty backtest trades in the journal spreadsheet, and load the sample desk packets into the Command Center to see the PASS and VETO cases.
 
 ## How to download
 
@@ -159,3 +163,7 @@ The full file list with byte sizes is in [MANIFEST.md](MANIFEST.md). Checksums a
   - [`congratulations-next-steps-Recap-Card.pdf`](Lecture-Resources/Section-07-animated-Command-Center-and-Approve-gate/Lecture-21-congratulations-next-steps/congratulations-next-steps-Recap-Card.pdf): One-page recap card (45,982 bytes)
 
 Total: 71 resource files, 14,553,274 bytes, in 21 lectures across 7 sections.
+
+## Disclaimer
+
+These materials are for education only and are not financial advice. Everything in this course and book is **paper trading only**: practice with simulated money, and never risk real money on anything you have not tested. Forex trading involves substantial risk of loss. Past or simulated results do not guarantee future results.
