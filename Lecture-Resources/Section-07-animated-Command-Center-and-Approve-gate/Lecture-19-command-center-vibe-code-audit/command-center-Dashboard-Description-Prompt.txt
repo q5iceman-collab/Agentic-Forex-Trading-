@@ -1,0 +1,55 @@
+Build me a Forex Command Center dashboard as a small website made of three files: index.html, styles.css and app.js. Use plain HTML, CSS and JavaScript only. No frameworks, no external scripts, no external fonts, no images from the internet, no installs.
+
+WHAT IT IS
+A paper / simulation dashboard for beginners. Four trading bots (Research, Scanner, Strategy, Risk and Sizing) each write one block of a single file called desk-packet.json. The dashboard reads that one packet, shows the four blocks, and keeps the final decision with me at a human Approve gate. It never places orders.
+
+LOOK AND THEME
+- A modern dark dashboard with a Light and Dark theme.
+- A toggle in the top bar switches between Light and Dark, and the page remembers my choice in the browser's local storage.
+- The top bar also shows a PAPER / SIMULATION MODE badge, my paper balance, the number of journal lines and the win rate.
+
+START BUTTON
+- A big button called Start Today's Analysis runs four steps, one for each bot: Research Bot, Scanner Bot, Strategy Bot and Risk and Sizing Bot.
+- Each step reads that bot's block of the packet, shows "working" and then its result.
+- The run ends on a card called Today's Result.
+
+PIPELINE STRIP
+- One stage for each bot and one more stage for the Human Approve Gate, five in total.
+- An animated line pulses from stage to stage as the packet is read.
+- Each stage shows a status pill such as IDLE, WORKING, CLEAR, PAIR, SETUP, PASS, LOCKED or UNLOCKED.
+
+FOUR BOT CARDS (below the pipeline, each with a status chip)
+1. Research Bot: status per pair (CLEAR or NO-TRADE WINDOW), events in the window, headlines checked, currency lean.
+2. Scanner Bot: top pair and the scores out of 5 (PAIR or NO CLEAN TREND).
+3. Strategy Bot: a canvas that draws illustrative daily candles around the packet's levels, with the 50 and 200 moving averages, the entry, the stop-loss and the 2R take-profit. Label the canvas clearly as teaching art and not market data. Next to it, a setup card and a six-point checklist.
+4. Risk and Sizing Bot: the numbers from the packet, a hand check of the position size, and what-if practice sliders for balance, risk per trade, stop distance and losing trades today. The sliders must never change the packet or the gate.
+
+TODAY'S RESULT AND THE APPROVE GATE
+- Today's Result shows the trade plan: pair and direction, entry, stop-loss, take-profit and position size.
+- On a VETO, REDUCE or NO SETUP day it shows NO TRADE TODAY: Gate Locked and the reason.
+- Two buttons stay locked until the gate opens: Approve & Log Paper Trade and Connect to Paper Trade.
+- The gate opens ONLY when paper_only is true, research is CLEAR for the pair, scanner says PAIR, strategy says SETUP with all six checks true, and risk says PASS.
+- The gate NEVER opens for a sample packet.
+
+THREE WAYS THE PACKET ARRIVES
+1. Automatic: when the page is served from a small local launcher (run_local.py, started by start_dashboard.bat on Windows) on 127.0.0.1, it reads desk-packet.json from the same folder by itself, with a Refresh Packet button.
+2. A Load Packet button that lets me pick a desk-packet.json file.
+3. A Paste JSON button that opens an Import Packet box for pasted text.
+Add two more buttons, Sample PASS and Sample VETO, that load built-in examples marked SAMPLE PACKET (Demo Only).
+If the page is opened by double-click, browsers do not let it read other local files on its own, so show a message that explains this and points to Load Packet or Paste JSON.
+
+PACKET CHECKS
+Check every packet. Refuse it and name the problem if it is not valid JSON (name the line number and show that line), if paper_only is not true, if a block or field is missing, if a status value is unknown, or if a field looks like a key, password, account number or trade instruction.
+
+JOURNAL, LOG AND HANDOFF
+- A journal table with the backtest columns: Date, Pair, Side, Entry, Stop, Target, Stop (pips), Units, Result, R, Spread (pips), Spread cost, Note. Add an Export CSV button and a box to write a no-trade line.
+- An activity log that records every action.
+- Connect to Paper Trade opens a window with a copy-ready trade ticket and a link to the TradingView chart (https://www.tradingview.com/chart/?symbol=FX: followed by the pair) that opens in a new tab only when I click it.
+
+SAFETY RULES
+- Paper money only. I press Approve myself. The bots never place orders.
+- The page may make exactly one network read: fetch ./desk-packet.json from its own folder, only on the local launcher.
+- The only web address in the code is the TradingView chart link above.
+- No keys, tokens, passwords or accounts anywhere. No connection to any broker. Nothing is sent out.
+
+When you are done, explain every part of the code in plain words, and tell me what each file is allowed to do.

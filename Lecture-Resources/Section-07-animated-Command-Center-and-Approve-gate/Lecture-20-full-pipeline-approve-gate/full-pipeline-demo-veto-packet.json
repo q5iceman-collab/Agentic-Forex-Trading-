@@ -1,0 +1,72 @@
+{
+  "schema": "desk-packet/1",
+  "created": "2026-12-17T07:00:00-07:00",
+  "path": "free",
+  "paper_only": true,
+  "research": {
+    "status": {
+      "EUR/USD": "NO-TRADE WINDOW"
+    },
+    "events": [
+      {
+        "time": "2026-12-17T06:15:00-07:00",
+        "currency": "EUR",
+        "event": "ECB interest rate decision",
+        "impact": "high",
+        "source": "TradingView economic calendar"
+      }
+    ],
+    "headlines": [
+      {
+        "title": "ECB rate decision and press conference scheduled this morning",
+        "source": "European Central Bank calendar"
+      }
+    ],
+    "lean": {
+      "EUR": "neutral",
+      "USD": "strong"
+    }
+  },
+  "scanner": {
+    "status": "PAIR",
+    "top_pair": "EUR/USD",
+    "scores": [
+      {
+        "pair": "EUR/USD",
+        "score": 5
+      },
+      {
+        "pair": "USD/JPY",
+        "score": 3
+      }
+    ]
+  },
+  "strategy": {
+    "status": "NO SETUP",
+    "pair": "EUR/USD",
+    "direction": "short",
+    "entry": null,
+    "stop": null,
+    "take_profit": null,
+    "reward_risk": null,
+    "checks": {
+      "trend": true,
+      "pullback": true,
+      "no_window": false,
+      "rr_2": false,
+      "spread": true,
+      "stop_pips_written": false
+    }
+  },
+  "risk": {
+    "status": "VETO",
+    "balance": 10000,
+    "risk_pct": 1,
+    "stop_pips": 0,
+    "pip_value_per_unit": 0.0001,
+    "units": 0,
+    "dollar_risk": 0,
+    "effective_leverage": 0,
+    "reason": "High-impact ECB rate decision inside the no-trade window."
+  }
+}

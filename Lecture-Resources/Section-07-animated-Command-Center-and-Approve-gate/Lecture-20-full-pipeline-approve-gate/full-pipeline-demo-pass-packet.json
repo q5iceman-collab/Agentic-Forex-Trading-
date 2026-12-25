@@ -1,0 +1,76 @@
+{
+  "schema": "desk-packet/1",
+  "created": "2026-12-18T07:00:00-07:00",
+  "path": "grok-bot",
+  "paper_only": true,
+  "research": {
+    "status": {
+      "EUR/USD": "CLEAR"
+    },
+    "events": [
+      {
+        "time": "2026-12-22T06:30:00-07:00",
+        "currency": "USD",
+        "event": "US GDP third estimate",
+        "impact": "medium",
+        "source": "TradingView economic calendar"
+      }
+    ],
+    "headlines": [
+      {
+        "title": "Dollar stays firm on daily downtrend below the 50-day average",
+        "source": "Reuters FX brief"
+      }
+    ],
+    "lean": {
+      "EUR": "weak",
+      "USD": "strong"
+    }
+  },
+  "scanner": {
+    "status": "PAIR",
+    "top_pair": "EUR/USD",
+    "scores": [
+      {
+        "pair": "EUR/USD",
+        "score": 5
+      },
+      {
+        "pair": "GBP/USD",
+        "score": 3
+      },
+      {
+        "pair": "USD/JPY",
+        "score": 2
+      }
+    ]
+  },
+  "strategy": {
+    "status": "SETUP",
+    "pair": "EUR/USD",
+    "direction": "short",
+    "entry": 1.0995,
+    "stop": 1.102,
+    "take_profit": 1.0945,
+    "reward_risk": 2,
+    "checks": {
+      "trend": true,
+      "pullback": true,
+      "no_window": true,
+      "rr_2": true,
+      "spread": true,
+      "stop_pips_written": true
+    }
+  },
+  "risk": {
+    "status": "PASS",
+    "balance": 10000,
+    "risk_pct": 1,
+    "stop_pips": 25,
+    "pip_value_per_unit": 0.0001,
+    "units": 40000,
+    "dollar_risk": 100,
+    "effective_leverage": 4.4,
+    "reason": ""
+  }
+}
